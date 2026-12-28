@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 — 2026-12-28
+
+- felddy/foundryvtt image 14.370.0 → 14.371.2 (automatic upstream update).
+
 ## 1.1.1 — 2026-11-09
 
 - felddy/foundryvtt image 14.367.0 → 14.370.0 (automatic upstream update).
